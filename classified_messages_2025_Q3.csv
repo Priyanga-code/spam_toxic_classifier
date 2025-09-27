@@ -1,0 +1,4 @@
+timestamp,user,message,prob_spam,label
+2025-09-25 17:23:53.144512,Colournshades,meet,0.15093544255917918,ham
+2025-09-25 18:35:51.462088,FREE MONEY!!! Click here now,0.5990562021252794,spam
+2025-09-25 18:52:05.874375,FREE!,0.9051773541371974,spam
